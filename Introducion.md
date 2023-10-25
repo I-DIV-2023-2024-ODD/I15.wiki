@@ -1,8 +1,8 @@
 # ENGINEERING EXPLORATION 
 ## Student information
-|SL no.|roll no.|Student Name|
+|SL no.|Roll no.|Student Name|
 |------|------------|--------|
-|1|950|parth Nakadi|
+|1|950|Parth Nakadi|
 |2|962|Shweta|
-|3|946|prajakta bhoje|
+|3|946|Prajakta bhoje|
 |4|956|Shreyas killiketar|
