@@ -18,7 +18,7 @@ Semi-Automatic Cardboard Cutting Machine.
 |13|Should the machine indicate after cutting the paper|Yes, it should indicate via Light bulb when it cuts the paper|Function|
 |14|Any safety measure to be added?|A buzzer should ring if any difficulty in cutting paper|Function|
 
-### 1.2 Clients Objective:
+##  1.2 Clients Objective:
 |Sl.no|Objecive|
 |-----|--------|
 |1 | Machine should be semi-automatic|
@@ -29,12 +29,12 @@ Semi-Automatic Cardboard Cutting Machine.
 ### Problem Defiiation version 1.1:
 Design a semi-automatic card sheet cutting machine which is portable, is user friendly and it runs on electricity. The weight of machine must be less then 3kg with size of the machine should be around 1.5 cubic feet. It should be able to cut A4 size paper with accuracy and the machine should run continuously for around 5-6 hours. The cost of the machine should not exceed more then Rs.5,000.
 
-### 1.5 Establish Function:
+##  1.5 Establish Function:
 
 |Sl.No | Functions|
 |------|----------|
 | 1|machine should have a sensor,so the paper should be sensed when placed inside|
-| 2| machine must alert after cutting a certain no. of papers|
+| 2|machine must alert after cutting a certain no. of papers|
 | 3| A safety buzzer to indicate any problem faced during cutting|
 
 ### Problem Definition 1.3 : 
