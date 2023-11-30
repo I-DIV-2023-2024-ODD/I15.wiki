@@ -25,6 +25,9 @@
 # Final Design : 
 ![Screenshot (9)](https://github.com/I-DIV-2023-2024-ODD/I15/assets/146834360/0d0d5149-3073-4077-9d63-44c830c9e038)
 
+![Screenshot (18)](https://github.com/I-DIV-2023-2024-ODD/I15/assets/146834360/22f8a4f9-8f3b-4fb0-b350-c947989835fd)
+
+
 
 
 # Circuit Diagram : 
