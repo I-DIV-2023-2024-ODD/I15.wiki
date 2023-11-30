@@ -30,5 +30,11 @@
 * It is understood that the
 ## Motor should be of 10 RPM
 
+# power calculations
+|sl No.| components| unit | voltage |current |total current|
+|------|-----------|------|---------|--------|-------------|
+|1|Arduino mega2560|1|5V|0.4A|
+|2|DC motor|2|0.3A|5V|0.3A|
+TOTAL CURRENT =
 
 
