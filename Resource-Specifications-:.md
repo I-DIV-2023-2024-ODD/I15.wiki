@@ -39,8 +39,9 @@
 TOTAL CURRENT = 0.48+0.72
               =1.2A
 POWER= VxI
-       
-The power is so we can use  
+       =5V×1.2A
+       =6 watts
+The power is 6 watt so we can use 5V,2A × 2 adapters
 
 
 
