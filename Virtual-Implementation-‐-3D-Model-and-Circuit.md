@@ -32,3 +32,8 @@
 
 
 # Circuit Diagram : 
+
+![WhatsApp Image 2023-11-30 at 8 29 49 PM](https://github.com/I-DIV-2023-2024-ODD/I15/assets/146834360/77e61657-f222-4d01-b2bc-9b8a2fa65cd0)
+
+
+
