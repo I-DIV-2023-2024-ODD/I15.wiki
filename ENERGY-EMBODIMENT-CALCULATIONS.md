@@ -3,7 +3,7 @@
 * carbon foot print is CO2 which is released into the atmosphere as a result of activity
 * carbon emission is considered as 0.85kg of CO2/year
 
-*Total power consumption for our project is 6W
+* Total power consumption for our project is 6W
      minimum consumption in a day= 6Wx4hrs
         
 =24Wh
