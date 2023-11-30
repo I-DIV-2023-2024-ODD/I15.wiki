@@ -33,8 +33,8 @@
 # power calculations
 |sl No.| components| unit | voltage |current |total current|
 |------|-----------|------|---------|--------|-------------|
-|1|Arduino mega2560|1|5V|0.4A|
-|2|DC motor|2|5V|0.3A|
-TOTAL CURRENT =
+|1|Arduino mega2560|1|5V|0.4A|0.4×1.2=0.48A|
+|2|DC motor|2|5V|0.3A|0.3×1.2×2=0.72A|
+TOTAL CURRENT = 
 
 
