@@ -1,0 +1,1 @@
+![](![circuit diagram](https://github.com/I-DIV-2023-2024-ODD/I15/assets/148034015/f738a92e-1316-427f-8b0e-f1b361b9378f))
