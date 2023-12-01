@@ -10,7 +10,7 @@
 * M3=1.412 kg(mass of roller base)
 * M4=0.009 kg(mass of link)
 * M5=0.182 kg(mass of blade)
-* M6=0.068 kg(mass of support mechanism)
+* M6=0.068 kg(mass of half circle mechanism)
 * M7=0.045 kg(mass of support mechanism)
 * M7=0.100 kg(mass of DC motor) 
 * Total mass= 4.126 kg
