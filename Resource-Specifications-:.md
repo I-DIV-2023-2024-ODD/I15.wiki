@@ -5,29 +5,41 @@
 * F=m×µ
 * So we need mass of the machine to calculate force 
 * Mass of each individual components : 
-* M1=2.250 kg(mass of base plate)
+## FOR ROLLER
 * M2=0.060 kg(mass of roller)
 * M3=1.412 kg(mass of roller base)
+* Total mass= 1.4 kg(for roller)
+## FOR lead screw
+* M1=2.250 kg(mass of base plate)
 * M4=0.009 kg(mass of link)
 * M5=0.182 kg(mass of blade)
-* M6=0.068 kg(mass of half circle mechanism)
+* M6=0.068 kg(mass of lead screw)
 * M7=0.045 kg(mass of support mechanism)
-* Total mass= 4.126 kg
-
+* Total mass= 2.200 kg(for base/lead screw)
 # Force
 * F=m×µ
-* F= 4.126×0.5
-* F= 2.063 N/m
-
+### for roller 
+* F=1.4N/m
+### for lead screw
+* F=2.2x1
+* =2.2N/m
 # Torque 
-* T=F×r
-* T=2.063×2.5
-* T= 5.15 kg/cm
+###  T=F×r
+* for roller
+* 1.4x2.5
+* =3.5 kg/cm
 * Safety factor =1.5
-* Total Torque = 5.1575×1.5= 7.736 kg/cm
+* Total Torque = 3.5x1.5=5.25 kg/cm
+### T=F×r
+* for lead screw
+* 2.2x0.35
+* =0.787kg/cm
+* Safety factor =1.5
+* Total Torque = 0.787x1.5= 1.18 kg/cm
 * By comparing the above Torque value to the RPM motor chart 
 * It is understood that the
-## Motor should be of 10 RPM
+## For roller Motor should be of 30 RPM
+## For lead screw Motor should be of 300 RPM
 
 # power calculations
 |sl No.| components| unit | voltage |current |total current|
