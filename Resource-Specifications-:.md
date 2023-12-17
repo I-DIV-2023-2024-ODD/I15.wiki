@@ -1,43 +1,20 @@
 # 1)Motor Sizing : 
-## To Calculate Torque : 
-* T=F×r
-* So we need to calculate force 
-* F=m×µ
-* So we need mass of the machine to calculate force 
-* Mass of each individual components : 
-## FOR ROLLER
-* M2=0.060 kg(mass of roller)
-* M3=1.412 kg(mass of roller base)
-* Total mass= 1.4 kg(for roller)
 ## FOR lead screw
-* M1=2.250 kg(mass of base plate)
-* M4=0.009 kg(mass of link)
-* M5=0.182 kg(mass of blade)
-* M6=0.068 kg(mass of lead screw)
-* M7=0.045 kg(mass of support mechanism)
-* Total mass= 2.200 kg(for base/lead screw)
-# Force
-* F=m×µ
-### for roller 
-* F=1.4N/m
-### for lead screw
-* F=2.2x1
-* =2.2N/m
-# Torque 
-###  T=F×r
-* for roller
-* 1.4x2.5
-* =3.5 kg/cm
-* Safety factor =1.5
-* Total Torque = 3.5x1.5=5.25 kg/cm
-### T=F×r
-* for lead screw
-* 2.2x0.35
-* =0.787kg/cm
-* Safety factor =1.5
-* Total Torque = 0.787x1.5= 1.18 kg/cm
-* By comparing the above Torque value to the RPM motor chart 
-* It is understood that the
+The lead screw will take 14sec to cover the total length roughly 
+Lead screw pitch is 2mm double start.
+so, in one revolution, the lead of lead screw will travel 4 mm of distance.
+
+Therefore, 300/14 = 21 mm/sec
+
+Hence, 21/4= 5.25 rpm/sec
+
+W.K.T,
+ 1 min=60sec
+therefore RPM of motor needed = 5.25x60 per/min
+                               = 315 rpm
+
+Since, these DC motor rpm comes in the market size of 100, 200, 300, 500. We will pick 300 rpm for our project.
+
 ## For roller Motor should be of 30 RPM
 ## For lead screw Motor should be of 300 RPM
 
