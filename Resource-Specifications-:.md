@@ -14,9 +14,16 @@ therefore RPM of motor needed = 5.25x60 per/min
                                = 315 rpm
 
 Since, these DC motor rpm comes in the market size of 100, 200, 300, 500. We will pick 300 rpm for our project.
+# FOR ROLLER
+## FORCE
+F=1.4 N/m
+## torque
+* =1.4 ×2.5 
+* =3.5 kg/cm
+* Safety factor =1.5
+* Total Torque 3.5x1.5=5.25kg/cm
 
-## For roller Motor should be of 30 RPM
-## For lead screw Motor should be of 300 RPM
+Therefore by comparing the above value to the chart we will use of 30 RPM DC motor
 
 # power calculations
 |sl No.| components| unit | voltage |current |total current|
