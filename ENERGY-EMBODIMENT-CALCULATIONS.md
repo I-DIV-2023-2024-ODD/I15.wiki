@@ -19,5 +19,5 @@ Assuming the carbon emission factor is 0.85kg ofCO2/year
 = 16.8kwhx0.85 of CO2/year
 =8.4kg of CO2
 
-therefore the carbon emission by card-sheet cutting machine is 6.12kg of CO2
+therefore the carbon emission by card-sheet cutting machine is 8.4kg of CO2
 
