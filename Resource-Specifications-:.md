@@ -20,7 +20,7 @@ F= m*g
 
 F=1.4 N/m
 ## torque
-torque= f*r
+torque= F*r
 * =1.4 ×2.5 
 * =3.5 kg/cm
 * Safety factor =1.5
