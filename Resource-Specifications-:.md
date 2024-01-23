@@ -17,6 +17,7 @@ Since, these DC motor rpm comes in the market size of 100, 200, 300, 500. We wil
 # FOR ROLLER
 ## FORCE
 F= m*g
+
 F=1.4 N/m
 ## torque
 torque= f*r
