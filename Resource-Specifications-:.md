@@ -16,8 +16,10 @@ therefore RPM of motor needed = 5.25x60 per/min
 Since, these DC motor rpm comes in the market size of 100, 200, 300, 500. We will pick 300 rpm for our project.
 # FOR ROLLER
 ## FORCE
+F= m*g
 F=1.4 N/m
 ## torque
+torque= f*r
 * =1.4 ×2.5 
 * =3.5 kg/cm
 * Safety factor =1.5
